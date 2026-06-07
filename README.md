@@ -1,7 +1,6 @@
 # Create: Smart Bounds
 
 This mod aims to reduce enormous and nonsense [render bounds](#what-are-render-bounds) for create block entities.
-You can check neoforge block entities render bounds with this command `/neoforge debug_blockentity_renderbounds true`
 
 It also reworks some block entities render [bounds caching](#render-bounds-caching)
 
